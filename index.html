@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ask the Void — an AI you can ask anything</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+<div class="vignette"></div>
+
+<main class="stage">
+  <div class="eyebrow">01001000 · live inference</div>
+  <h1>Every answer is<br>already a <span class="num">number</span><br>waiting to surface</h1>
+  <p class="sub">Somewhere under all this noise is the answer to your question. Click below, watch it converge, and ask.</p>
+  <button class="ask-btn" id="askBtn">
+    <span class="dot"></span> Ask a question
+  </button>
+  <div class="hint" id="hint">click to converge the field →</div>
+</main>
+
+<div class="chat-overlay" id="chatOverlay">
+  <div class="chat-panel">
+    <div class="chat-head">
+      <div class="who">
+        <div class="avatar">0¹</div>
+        <div>
+          <div class="title">Ask the Void</div>
+          <div class="status">online · thinking in base 10</div>
+        </div>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-input-row">
+      <input id="chatInput" type="text" placeholder="Type your question…" autocomplete="off" />
+      <button class="send-btn" id="sendBtn" aria-label="Send">➤</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
